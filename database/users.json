@@ -1,0 +1,300 @@
+[
+  {
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "name": "Ryan",
+    "pin": "1234",
+    "accountValid": false,
+    "scopesUpdated": false,
+    "discordLinked": false,
+    "admin": false,
+    "accessToken": null,
+    "refreshToken": null,
+    "expiresIn": null,
+    "listeningStatus": {
+      "listining": false,
+      "song": {
+        "songId": "4j08A1efdJcVINBHSmQKPS",
+        "progress_ms": 0,
+        "duration_ms": 0
+      },
+      "repeat_state": null,
+      "updated": null
+    },
+    "dailySong": {
+      "id": "4QlzkaRHtU8gAdwqjWmO8n",
+      "name": "PLACEHOLDER",
+      "error": false,
+      "errorMessage": null,
+      "updated": null,
+      "lastChanged": null
+    },
+    "playlistId": null,
+    "weeklyDiscordHook": null,
+    "dailyDiscordHook": null,
+    "createdAt": null,
+    "lastLogin": null,
+    "accessTicket": null,
+    "refreshTicket": null,
+    "ticketExpiry": null,
+    "expoNotificationToken": null,
+    "following": [],
+    "followRequests": {
+      "outgoing": [
+        "b675786d-1607-4845-886b-b50c1e0d9256"
+      ],
+      "incoming": []
+    }
+  },
+  {
+    "id": "b675786d-1607-4845-886b-b50c1e0d9256",
+    "name": "Kamran",
+    "pin": "2795",
+    "accountValid": true,
+    "scopesUpdated": true,
+    "discordLinked": true,
+    "admin": true,
+    "accessToken": "BQD2pXKgC_xxJu3-eLVSRHSFVikZWi7JBUipCW4DRvExuINyHL4yyjfHHgCZFXNlNwpk5aMYxtP793yns0ymEV2PaxvMtzDHIM6LWuR_XYVi1KfmXFT0wXCC8LstrkJYj1117c2yrkf2xFuHb5M2SH3CtI2MGNLK5DqCSmXHgyhdhcqMJEY_fIXaDvJcAtfnZJ3htVf0wdObFpq7iwEZQ2QPcX-qrHg-nyGMZ4tGGwuDiDOkLODJEz5e7swY8PFR26lMWCceHPW4vHgA0roT_WAe2JZpyu9SK79X8pnekt6jYwSskK6FBgwiSxGAM3rdn5liq22gRQg1t1kSQiTsUUsldku3Vw",
+    "refreshToken": "AQDwbAnm_WTazJkrlY_8eqJvJF7O7pMgsAa_6dxq8wJcooEEpDKl2L2DmyEkop5D0FMGWXonD3Z6Nu3LpRQNwFnHfPhO-ruwLE5gaBjEGjhOtkBTO0sc37_o9m6vfrXuW9Q",
+    "expiresIn": 1760215614512,
+    "listeningStatus": {
+      "listening": false,
+      "updated": "2025-10-05T16:23:43.591Z",
+      "song": {
+        "id": "2hns6Dv29Yrg68AVTJiAyA",
+        "progress_ms": 9299,
+        "duration_ms": 208493
+      },
+      "repeat_state": false,
+      "lastChanged": "2025-10-05T14:40:56.027Z"
+    },
+    "dailySong": {
+      "id": "4QlzkaRHtU8gAdwqjWmO8n",
+      "name": "PLACEHOLDER",
+      "error": false,
+      "errorMessage": null,
+      "updated": null,
+      "lastChanged": null
+    },
+    "playlistId": "1dlzXMcMKPc95HCuaDJKVo",
+    "weeklyDiscordHook": null,
+    "dailyDiscordHook": "https://discord.com/api/webhooks/1390396851357876357/CAr1cK-IEzZER6Kj8AHwFBDjNsdaDVRrnhSX4PjktCF9rGCUvPXbKjAZ3d5IX0T8nMPC",
+    "createdAt": "2025-06-30T10:47:43.105Z",
+    "lastLogin": "2025-10-05T11:46:59.946Z",
+    "accessTicket": null,
+    "refreshTicket": null,
+    "ticketExpiry": null,
+    "expoNotificationToken": "ExponentPushToken[nH9n2iAd4wOq1iywWECWzL]",
+    "following": [
+      "e80c7e25-3fd1-40ce-abf4-d763e5f151b8",
+      "0b26c9cf-1ff0-44c9-a40f-e3968817c798",
+      "7af9224f-f968-485a-b834-bbe34a262bb5",
+      "08629d64-a267-40fb-b78a-b1654b94ae95"
+    ],
+    "followRequests": {
+      "outgoing": [],
+      "incoming": [
+        "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+      ]
+    }
+  },
+  {
+    "id": "e80c7e25-3fd1-40ce-abf4-d763e5f151b8",
+    "name": "Lucas",
+    "pin": "1234",
+    "accountValid": true,
+    "scopesUpdated": true,
+    "discordLinked": true,
+    "admin": false,
+    "accessToken": "BQAjvtKLMOTD6QigDDcJYq7UdcmoFRDoUkcKUl6zOZNL9NN0D0J1MdjIgwXTsqIZmaAIUTPPi2wTRE7Ap4kvvWSjsy-vzmQR7R0mPPWEVWjlfSylgYDadISNEI9TjIiT7cVWnOrdaJLJxDxGdmtVTltCSWHKeXRRTdkdmnYHUo0XII4PIFf1IZoXIKN2nuQm-m4LSWB2P1qH1mqvvP-lOg4PCcz98Y35eMjW0BpFmJlW6Lf3o4k5_cnsuh3eUVomb8w-A78HksyyNdV6BR5iXANI3ybFWrWRGoHYibcXj5p2CiDlg3cP-GaVyW84yxamn21ulS_f5A",
+    "refreshToken": "AQAGsemm-6Bqk6AR05TA9HA2dN1CHX8uUSPSoFWfb99cXjC-ibSwvdgMsbFIgM1Y8HUaNlCoj6H03li_LG1MPSBctcvsGkNSH9tSu6IIx6b4M5f9EK2xMCXBbkHzl71lzEQ",
+    "expiresIn": 1760215614877,
+    "listeningStatus": {
+      "listening": false,
+      "updated": "2025-10-05T16:23:43.706Z",
+      "song": {
+        "id": "2G8PweZBBwTpyP8vpNQJK2",
+        "progress_ms": 262879,
+        "duration_ms": 268480
+      },
+      "repeat_state": false,
+      "lastChanged": "2025-10-05T15:35:42.570Z"
+    },
+    "dailySong": {
+      "id": "4QlzkaRHtU8gAdwqjWmO8n",
+      "name": "PLACEHOLDER",
+      "error": false,
+      "errorMessage": null,
+      "updated": null,
+      "lastChanged": null
+    },
+    "playlistId": "41MXh1bpryT0B2LUFl3UEe",
+    "weeklyDiscordHook": null,
+    "dailyDiscordHook": "https://discord.com/api/webhooks/1401859641033494558/y_mGCx2SqUOiXzQlCB3d5xjOYqx-yhmUHgo_gzM1hXjf9qpRBTzQqcGnrmxc3T82_cQV",
+    "createdAt": "2025-08-04T09:29:44.279Z",
+    "lastLogin": "2025-10-05T09:22:33.975Z",
+    "accessTicket": null,
+    "refreshTicket": null,
+    "ticketExpiry": null,
+    "expoNotificationToken": null,
+    "following": [
+      "b675786d-1607-4845-886b-b50c1e0d9256",
+      "0b26c9cf-1ff0-44c9-a40f-e3968817c798",
+      "7af9224f-f968-485a-b834-bbe34a262bb5",
+      "08629d64-a267-40fb-b78a-b1654b94ae95"
+    ],
+    "followRequests": {
+      "outgoing": [],
+      "incoming": []
+    }
+  },
+  {
+    "id": "0b26c9cf-1ff0-44c9-a40f-e3968817c798",
+    "name": "Theo",
+    "pin": "2609",
+    "accountValid": true,
+    "scopesUpdated": false,
+    "discordLinked": true,
+    "admin": false,
+    "accessToken": "BQChyaabH-ylrhryd4NSPQDBk37idGbKHeK9jk8B6qwwi8Qz-UxTBvjKS9dQsTSb-kV1YOPLdmjj6KgloIz3WRvmJVp4yNvEBKHruCY7RJvgejcpDpstDIrpWMGws3gJ-2MaQg0FaaDTiZqYA59eypTf8yKkYVQdtuLbewNOCA_TY_R6DmHxrPCMsIuEkz3x3KnBXjWhoaTvXNew4brqjUoRviaViFa5mJ6oo9OxIP3SJGHdmGWwzPsyA_fIjzeynQ2KdoyeBMqQnR8hmXtc7ZfD1P9IN-_jKbviBJU9-s2qVNs7XB0jno9fq1opDUU",
+    "refreshToken": "AQDV2pTHQIPL-7GAmauJrHBCuPUL5JujrH5yjDRaMkYsBH5Y-qZdDMb09AhVark7HPTd8iP6hQ6zgrU7lRpzt_cEC3_VR7pJQt17DjWiNiN_ANRyUu3l2_no9xWUR6bFDBo",
+    "expiresIn": 1761442542140879,
+    "listeningStatus": {
+      "listening": false,
+      "updated": "2025-10-05T16:23:43.743Z",
+      "song": {
+        "id": "2RWQocwO9CRJL617lTZ5fi",
+        "progress_ms": 150848,
+        "duration_ms": 258333
+      },
+      "repeat_state": false,
+      "lastChanged": "2025-10-05T15:53:27.747Z"
+    },
+    "dailySong": {
+      "id": "4QlzkaRHtU8gAdwqjWmO8n",
+      "name": "PLACEHOLDER",
+      "error": false,
+      "errorMessage": null,
+      "updated": null,
+      "lastChanged": null
+    },
+    "playlistId": "44vVuBg1ZBgzFhSwpnXTb6",
+    "weeklyDiscordHook": null,
+    "dailyDiscordHook": "https://discord.com/api/webhooks/1408060973729714196/VCM6nRkB6kpE9H8IsYrdn6nH8Z62nZtMJy72G5tJRPzWmg-ujpeq0h60W5PUsrKeLObQ",
+    "createdAt": "2025-08-21T12:11:37.363Z",
+    "lastLogin": "2025-09-22T20:06:08.743Z",
+    "accessTicket": null,
+    "refreshTicket": null,
+    "ticketExpiry": null,
+    "expoNotificationToken": null,
+    "following": [
+      "b675786d-1607-4845-886b-b50c1e0d9256",
+      "e80c7e25-3fd1-40ce-abf4-d763e5f151b8",
+      "7af9224f-f968-485a-b834-bbe34a262bb5",
+      "08629d64-a267-40fb-b78a-b1654b94ae95"
+    ],
+    "followRequests": {
+      "outgoing": [],
+      "incoming": []
+    }
+  },
+  {
+    "id": "7af9224f-f968-485a-b834-bbe34a262bb5",
+    "name": "Harry",
+    "pin": "2506",
+    "accountValid": true,
+    "scopesUpdated": false,
+    "discordLinked": true,
+    "admin": false,
+    "accessToken": "BQCyFKToMJSv1VV_ElRETCV0Uc-hS-D2UO4wEVBNZ3bz8FN-YsJQaKe9kmds8pRFSrm7r0BlGay8rTnF9d54vv4hqSqzAU5JtctFMkRSiwK8E5segrCvj0gDGMi2dfB_s_Wu1s1KV-_qqefZc5HyS6jx5uzjIAfSmizjpDyk3xWLuCZGuRE-ol8PBTRD_72_wkpXo0fr61FRTMrN3-jtN2WzYuI3aLtbTvmPpG8PISAwgOeAS4IqA8AepzbWCpvP_hQBRHKHsbPKE_Ug-8zOi5JroFMGW4YA1BAobZVyWWlp3AQYeqRWuV_R2Qy61X0",
+    "refreshToken": "AQA0CuZo0CfbZjbnD6u2phDAcPxILBV8in-pyzaewy0O4-r2AAnIbexc12JzqvX1CE4j9P4M48SElF3fPJldvcNsgth0bz-Hqomx69V6lytVfH6rtvds2Eatg9SaAnlFQU4",
+    "expiresIn": 1761441370931840,
+    "listeningStatus": {
+      "listening": false,
+      "updated": "2025-10-05T16:23:43.785Z",
+      "song": {
+        "id": "2Y78OecVf4ZO6zdokTkEiY",
+        "progress_ms": 16854,
+        "duration_ms": 196289
+      },
+      "repeat_state": false,
+      "lastChanged": "2025-10-05T15:53:27.926Z"
+    },
+    "dailySong": {
+      "id": "4QlzkaRHtU8gAdwqjWmO8n",
+      "name": "PLACEHOLDER",
+      "error": false,
+      "errorMessage": null,
+      "updated": null,
+      "lastChanged": null
+    },
+    "playlistId": "4qc3VSVbT84okg679G0QqI",
+    "weeklyDiscordHook": null,
+    "dailyDiscordHook": "https://discord.com/api/webhooks/1408061285505175622/tKtTc1jpx1b4PvSQo-WmTCzZXgVSjdDqjCBJuIIWyZCLQr6rnbAqr9BTWHKN3Ll2xhPU",
+    "createdAt": "2025-08-21T12:12:51.445Z",
+    "lastLogin": "2025-09-30T07:11:38.923Z",
+    "accessTicket": null,
+    "refreshTicket": null,
+    "ticketExpiry": null,
+    "expoNotificationToken": null,
+    "following": [
+      "b675786d-1607-4845-886b-b50c1e0d9256",
+      "e80c7e25-3fd1-40ce-abf4-d763e5f151b8",
+      "0b26c9cf-1ff0-44c9-a40f-e3968817c798",
+      "08629d64-a267-40fb-b78a-b1654b94ae95"
+    ],
+    "followRequests": {
+      "outgoing": [],
+      "incoming": []
+    }
+  },
+  {
+    "id": "08629d64-a267-40fb-b78a-b1654b94ae95",
+    "name": "Jaden",
+    "pin": "12345",
+    "accountValid": true,
+    "scopesUpdated": true,
+    "discordLinked": true,
+    "admin": false,
+    "accessToken": "BQDB81N2lr5eaaBPivf1IokFW5cVS4_4Fjv3o93ybjzkpn-d3GrnUG1haOVqOogx7qnk-B5c4QOtgtZi24hIUaRZNI393cNRIiOaYtTXTIjMbihyZpcYaE8iZBaQRJ_KjjvEojMbhZTrydjv70pexM58P0G1TJRtGx_z7YYUp051lCpq8mILp_SK6OdVAv0OoBQise_7Y3-9wRvDH3Q0mp-SLaI090IR59E5LFmh0YpgzGXCAx52BMI834UfHe1xe-fhR3DC3DIV_BlAmYw9ADctuJsHyXIwmFHDFkBTBeWCyPn0IQIF84daEZDWWMFQJpBgLzt6DQ",
+    "refreshToken": "AQDgxy-uNBrghHREkYZtChOy2zyq7ewfuY0C11r_t2ZIfDYlzm9WO1yHmhutUV0pwnoW8Dmd8E8kI_Sr-Rz3JfHY2Eb7nOtMRnakLVzXwcnzjC82j1gfNTo3KGFPl7H-Uj8",
+    "expiresIn": 1760215615242,
+    "listeningStatus": {
+      "listening": false,
+      "updated": "2025-10-05T16:23:43.929Z",
+      "song": {
+        "id": "4m0q0xQ2BNl9SCAGKyfiGZ",
+        "progress_ms": 10302,
+        "duration_ms": 347525
+      },
+      "repeat_state": false,
+      "lastChanged": "2025-10-05T14:31:10.910Z"
+    },
+    "dailySong": {
+      "id": "4QlzkaRHtU8gAdwqjWmO8n",
+      "name": "PLACEHOLDER",
+      "error": false,
+      "errorMessage": null,
+      "updated": null,
+      "lastChanged": null
+    },
+    "playlistId": "5Kc8PL4JGEffHdtf165INn",
+    "weeklyDiscordHook": null,
+    "dailyDiscordHook": "https://discord.com/api/webhooks/1390385637814829198/7lZdkEjxGCVw3fdC9BTWGBFPyP6S0tr1v9jNJuPo57yDjP0lww247LbE365U-L1lQ7E-",
+    "createdAt": "2025-07-03T17:36:08.810Z",
+    "lastLogin": "2025-08-14T15:15:51.323Z",
+    "accessTicket": null,
+    "refreshTicket": null,
+    "ticketExpiry": null,
+    "expoNotificationToken": null,
+    "following": [
+      "b675786d-1607-4845-886b-b50c1e0d9256",
+      "e80c7e25-3fd1-40ce-abf4-d763e5f151b8",
+      "0b26c9cf-1ff0-44c9-a40f-e3968817c798",
+      "7af9224f-f968-485a-b834-bbe34a262bb5"
+    ],
+    "followRequests": {
+      "outgoing": [],
+      "incoming": []
+    }
+  }
+]

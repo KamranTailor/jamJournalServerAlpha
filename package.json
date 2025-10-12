@@ -1,0 +1,31 @@
+{
+  "name": "jamjournalalphaserver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.4.1",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "discord.js": "^14.22.1",
+    "dotenv": "^17.2.2",
+    "expo-server-sdk": "^4.0.0",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "jsonwebtoken": "^9.0.2",
+    "luxon": "^3.7.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2",
+    "path": "^0.12.7",
+    "spotify-web-api-node": "^5.0.2",
+    "uuid": "^13.0.0"
+  }
+}
