@@ -5,6 +5,7 @@ import { dailySongDiscord, dailySongError } from './logDiscord.js';
 import makeRecap from "./makeRecap.js";
 import dailySongMaster from './dailySong.js';
 import sendPushNotification from '../../functions/notfications/send.js'
+import cacheSongs from '../../functions/cache/cacheSongs.js';
 
 export default async function recapMaster() {
     const filePath = path.join("database", "users.json");
@@ -24,7 +25,8 @@ export default async function recapMaster() {
             dailySong = await dailySongMaster(user, recap.data);
             await saveDailySongReport(dailySong, user.id);
             
-            sendPushNotification(user.id, '🗓️ New Daily Song', `${dailySong.data.songName} by ${dailySong.data.artists.map(a => a.name).join(', ')}`)
+            const dailySongData = await cacheSongs(dailySong.data.topSong.id);
+            sendPushNotification(user.id, '🗓️ New Daily Song', `${dailySongData.name} by ${dailySongData.artists.map(a => a.name).join(', ')}`)
             
             if (user.discordLinked) await dailySongDiscord(user, dailySong.data);
 

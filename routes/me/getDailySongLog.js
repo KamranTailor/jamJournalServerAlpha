@@ -13,9 +13,10 @@ router.get('/', async (req, res) => {
     if (!id) {
         return res.status(400).json({ success: false, error: 'User ID is required' });
     }
+    const filePath = path.resolve(process.cwd(), 'database', 'users', id, 'dailySongReport.json');
 
-    const filePath = path.join('database', 'users', id, 'dailySongReport.json');
 
+    console.log(filePath)
     if (!fs.existsSync(filePath)) {
         return res.status(404).json({ success: false, error: 'Report not found.' });
     }

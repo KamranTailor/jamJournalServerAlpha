@@ -35,4 +35,5 @@ export default async function setUpSchedules() {
     //recapMaster()
     await pickup()
     await validateDatabase()
+    await recapMaster();
 }
